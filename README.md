@@ -32,7 +32,7 @@ El diseño se desarrolló completo en SolidWorks. Se realizaron:
 
 ![Resultado de la simulación estática](simulaciones/simulacion.png)
 
-Las simulaciones pesadas no están en este repositorio. Enlace: TODO (Drive).
+Las simulaciones pesadas no están en este repositorio. Enlace: https://drive.google.com/drive/folders/1ZnEi9rfEaaxUdz_YejhRNZF1QOMcScIg?usp=sharing
 
 ## Viabilidad
 
@@ -56,7 +56,7 @@ Las simulaciones pesadas no están en este repositorio. Enlace: TODO (Drive).
 | Artemio Espino Argüelles | Diseño |
 | Elías | Diseño |
 | Andrea | Diseño |
-| Arlet | Diseño/Líder |
+| Arlette | Diseño/Líder |
 
 ## Licencia
 

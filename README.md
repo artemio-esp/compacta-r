@@ -21,7 +21,7 @@ Compacta-R es un compactador manual pensado para uso de pepenadores informales, 
 - **Cuerpo de PVC** con ranuras guía.
 - **Base de HDPE.**
 
-![Render de Compacta-R](renders/render.png)
+![Render de Compacta-R](renders/Botella PET.png)
 
 ## Diseño y simulación
 

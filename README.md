@@ -53,10 +53,10 @@ Las simulaciones pesadas no están en este repositorio. Enlace: TODO (Drive).
 
 | Integrante | Rol |
 |---|---|
-| Artemio Espino Argüelles | Diseño (modelado 3D), costeos, renders e investigación |
-| Elías | TODO |
-| Andrea | TODO |
-| Arlet | TODO |
+| Artemio Espino Argüelles | Diseño |
+| Elías | Diseño |
+| Andrea | Diseño |
+| Arlet | Diseño/Líder |
 
 ## Licencia
 
